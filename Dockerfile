@@ -6,7 +6,6 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY project/app/ ./app/
-COPY project/model.joblib ./model.joblib
 
 EXPOSE 8501
 
