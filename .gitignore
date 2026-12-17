@@ -222,3 +222,10 @@ __marimo__/
 # Project
 .idea/
 project/model.joblib
+project/app/model.joblib
+project/app/model_meta.json
+
+# MLflow
+mlflow.db
+mlruns/
+mlartifacts/

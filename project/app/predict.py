@@ -5,7 +5,7 @@ from sklearn.datasets import load_iris
 
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR.parent / "model.joblib"
+MODEL_PATH = BASE_DIR / "model.joblib"
 
 model = joblib.load(MODEL_PATH)
 species_names = load_iris().target_names

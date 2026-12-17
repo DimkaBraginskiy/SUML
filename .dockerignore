@@ -17,3 +17,10 @@ __pycache__/
 uv.lock
 *.md
 project/train_model.py
+
+mlflow.db
+mlruns/
+mlartifacts/
+**/mlflow.db
+**/mlruns/
+**/mlartifacts/
